@@ -12,11 +12,11 @@ function cipherAction(type) {
         return;
     }
 
-    // 3. Combine the identity string [cite: 9, 28]
+    // 3. Combine the identity string
     const fullIdentity = name + " | " + year + " | " + course;
     document.getElementById('combinedText').innerText = fullIdentity;
 
-    // 4. Run the shift math
+    // 4. Run the algorithm
     let output = "";
     const isEncrypt = (type === 'encrypt');
     

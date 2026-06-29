@@ -12,7 +12,7 @@ body {
     border: 2px solid #dee2e6;
     border-radius: 10px;
     width: 450px;
-    box-shadow: 5px 5px 0px #adb5bd; /* "Student project" drop shadow style */
+    box-shadow: 5px 5px 0px #adb5bd;
 }
 
 h2 { margin: 0; color: #343a40; }
